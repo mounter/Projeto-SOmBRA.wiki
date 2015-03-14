@@ -1,5 +1,3 @@
-# Ambiente de Desenvolvimento
-
 Esta seção descreve os pré-requisitos para a compilação do SOmBRA e das suas dependências.
 
 ## Requisitos
